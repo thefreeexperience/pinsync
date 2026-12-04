@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pinsync Privacy Policy</title>
+<meta name="description" content="Privacy policy for pinsync, a personal read-only tool that archives the owner's own Pinterest boards and Pins.">
+<style>
+  :root { --ink:#1d1d1f; --muted:#5f5f66; --line:#e4e2dc; --bg:#fbfaf7; --accent:#9b2c22; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 34px; line-height:1.2; margin: 0 0 8px; letter-spacing:-.01em; }
+  h2 { font-size: 21px; margin: 40px 0 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  .meta { color: var(--muted); margin-bottom: 28px; }
+  .summary { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 22px; margin: 24px 0 8px; }
+  .summary p:last-child { margin-bottom:0; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>pinsync Privacy Policy</h1>
+<p class="meta">Effective date: December 4, 2026 &middot; Last updated: December 4, 2026</p>
+
+<div class="summary">
+  <p><strong>In short:</strong> pinsync is a personal, single-user tool. With the account owner's permission, it reads that person's own Pinterest boards and Pins and saves a copy on their own computer. It never posts, edits or deletes anything on Pinterest. It does not access other people's accounts, does not sell or share data, does not show ads, and does not track anyone.</p>
+</div>
+
+<h2>1. Who we are</h2>
+<p>pinsync (“the app”, “we”) is a personal software tool created and operated by [YOUR NAME], who uses it to manage their own Pinterest account. The app connects to Pinterest through the official Pinterest API. pinsync is an independent tool and is not affiliated with, endorsed by or sponsored by Pinterest.</p>
+<p>Contact: <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a></p>
+
+<h2>2. What the app does</h2>
+<p>pinsync makes a private, local archive of the Pins saved on the connected account. For each Pin it saves the image, title, description and destination link. It can also read the public web page the Pin links to, so it can record useful details such as a recipe's ingredients or a product's price. It then writes notes and a summary report to a folder on the user's own computer.</p>
+
+<h2>3. Information the app accesses</h2>
+<p>When the account owner signs in with Pinterest and approves access, pinsync requests read-only permissions and accesses:</p>
+<ul>
+  <li><strong>Account information:</strong> the Pinterest username, used to confirm which account is connected.</li>
+  <li><strong>Boards and board sections:</strong> names and IDs, used to organize the saved Pins into folders.</li>
+  <li><strong>Pins:</strong> Pin IDs, titles, descriptions, destination links, image URLs, alt text and the dates they were saved. If the owner chooses to include secret boards, this also covers Pins on those boards.</li>
+</ul>
+<p>pinsync does <strong>not</strong> request write permissions. It cannot create, change or delete Pins, boards or any other Pinterest content. It does not access followers, messages, ads, billing or any other account's data. It never asks for, collects or stores Pinterest passwords: sign-in happens on Pinterest's own website through Pinterest's standard authorization (OAuth).</p>
+
+<h2>4. How the information is used</h2>
+<p>The information is used only to provide the app's features to the account owner:</p>
+<ul>
+  <li>saving copies of the owner's Pins, images and links</li>
+  <li>extracting details from the web pages those Pins link to</li>
+  <li>producing notes, summaries, tags and reports for the owner's personal reference</li>
+</ul>
+<p>The information is not used for advertising, profiling, marketing or any purpose unrelated to these features.</p>
+
+<h2>5. Where the information is stored</h2>
+<p>pinsync runs on the account owner's own computer. Everything it collects is stored only in files in a folder that the owner chooses on that computer. The app has no servers and no database of its own, and it does not upload the archive anywhere.</p>
+<p>The authorization tokens Pinterest issues are stored in a private file on the same computer, readable only by the owner's user account. They are used only to make requests to the Pinterest API on the owner's behalf.</p>
+
+<h2>6. Sharing and third parties</h2>
+<p>pinsync does not sell, rent, trade or share Pinterest data with anyone. The only outside services the app contacts are:</p>
+<ul>
+  <li><strong>Pinterest</strong>, through its official API, to read the owner's boards and Pins and to download Pin images.</li>
+  <li><strong>The websites the owner's Pins link to</strong>, which pinsync visits in the same way a web browser does, to read publicly available page content.</li>
+  <li><strong>An AI model, only if the owner turns this feature on.</strong> The owner can generate summaries with a model running on their own computer, in which case no data leaves the computer. If the owner instead chooses a cloud AI provider (such as Anthropic's Claude API), the Pin's title, description, link, image and page text are sent to that provider only to generate the summary, under that provider's own terms and privacy policy.</li>
+</ul>
+<p>pinsync does not use cookies, analytics, tracking pixels or advertising networks.</p>
+
+<h2>7. Data retention and deletion</h2>
+<p>The archived files stay on the owner's computer until the owner deletes them. The owner can:</p>
+<ul>
+  <li><strong>Delete the archive</strong> at any time by deleting the output folder.</li>
+  <li><strong>Disconnect the app from Pinterest</strong> by removing it from the apps with access in their Pinterest account settings, and by deleting the local token file. After that, pinsync can no longer read anything from the account.</li>
+</ul>
+<p>pinsync keeps no copy of the data anywhere else, so deleting the local files removes it completely.</p>
+
+<h2>8. Security</h2>
+<p>All requests to Pinterest use encrypted HTTPS connections. Tokens and app credentials are kept in files that only the owner's computer account can read, and they are never stored in the archive folder or shared. Access is limited to the minimum read-only permissions the app needs.</p>
+
+<h2>9. Children's privacy</h2>
+<p>pinsync is a personal tool for an adult account owner. It is not directed to children and does not knowingly collect information from children under 13, or under the minimum age required where they live.</p>
+
+<h2>10. Compliance with Pinterest's policies</h2>
+<p>pinsync uses the Pinterest API in line with Pinterest's Developer Guidelines and Developer &amp; API Terms of Service. If Pinterest asks for data obtained through its API to be deleted, or if access to the app is revoked, the related data will be deleted.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>If the way pinsync handles information changes, this page will be updated and the “Last updated” date at the top will change.</p>
+
+<h2>12. Contact</h2>
+<p>Questions about this policy or about pinsync can be sent to [YOUR NAME] at <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a>.</p>
+
+<footer>&copy; 2026 [YOUR NAME]. pinsync is an independent tool and is not affiliated with Pinterest.</footer>
+</main>
+</body>
+</html>
